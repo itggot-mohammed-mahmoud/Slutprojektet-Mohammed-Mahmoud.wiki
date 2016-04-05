@@ -10,7 +10,7 @@ Ahmed Al-Fakih, 24 år gammal, VD för det kända tv-bolaget Al Jazeera sport. A
 
 
 ### _Scenario 1:_
-
+”Jag har äntligen bestämt mig, det måste vara Ballbeck tempel i Libanon som jag besöker härnäst” sa Ahmed. Det visar att Ahmed har besökt sjukt många kända tempel runt om i världen som erbjuder härliga utsikter, hemligheter och historier. Men han har inte besökt något i sitt egna hemland och detta måste ändras tycker han. Men innan han besöker landet så vill han helst vara så förberedd som möjligt, men plötsligt så blir han störd utav lite oljud vid ingången till hemmet. Någon har tydligen öppnat falluckan och kastat in brev, post och reklam, säkert brevmannen tänkte han. När Ahmed då gick fram till högen som låg vid dörren så var det ett papper som på momangen fångade hans blick. Det var ett papper med färgerna vit, rött och grönt, det var Libanons flag färger tänkte Ahmed som snabbt började läsa vad som stod på pappret. Pappret berättade om en ny skapad sida som berättade om allt Libanon har att erbjuda, alla ställen du borde besöka och alla kända maträtter som du borde pröva. Ahmed blev riktigt nyfiken över denna nya sida och bestämde sig då för att besöka den. Hemsidan såg väldigt välgjord ut så han fortsatte sökandet genom att kolla igenom den allmänna information om Libanon som befann sig som startsida för att sedan klicka sig vidare för att just leta efter information om Ballbeck tempel. Som tur var så hade sidan ganska mycket information om templet och dess historia vilket gjorde Ahmed imponerad. Han registrerade sig som medlem för att kunna utrycka sin tacksamhet till skaparen av sidan för att sedan kunna börja packa väskan. Ledigt från jobbet skulle han ta och Libanon skulle vara resmålet. 
 
 
 
