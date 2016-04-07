@@ -9,7 +9,7 @@
 
 
 ### _Målgruppsanalys:_
-Hemsidans målgrupp riktar sig till ungdomar, vuxna och pensionärer i alla åldrar. Den är till för dig som är intresserad för landet, den är till för dig som har obesvarade frågor och som vill lära sig mer om landet. Den välkomnar dig som vill lära sig om alla underbara delikatesser som landet har att erbjuda, alla underbara ställen man kan besöka och rent av för dig som har obesvarade frågor kring landet. Jag kommer nu kort berätta om vad för sorts problem sidan kan lösa.
+Hemsidans målgrupp riktar sig till ungdomar, vuxna och pensionärer i alla åldrar. Den är till för dig som är intresserad för landet Libanon, den är till för dig som har obesvarade frågor och som vill lära sig mer om landet. Den välkomnar dig som vill lära sig om alla underbara delikatesser som landet har att erbjuda, alla underbara ställen man kan besöka och rent av för dig som har obesvarade frågor kring landet. Jag kommer nu kort berätta om vad för sorts problem sidan kan lösa.
 
 ### _Personas 1:_
 Ahmed Al-Fakih, 24 år gammal, VD för det kända tv-bolaget Al Jazeera sport. Ahmed bor i ett radhus mitt i centrala Stockholm och är ett stort fan vad gäller kända tempel runt om i världen. Han anses enligt sina arbetskollegor vara en riktigt glad och ödmjuk person som är lätt att tala med om alla sorters problem. På grund utav hur han har det ekonomiskt ställt så åker han ofta på resor för att besöka alla kända tempel som finns stationerade överallt runt om i världen.
