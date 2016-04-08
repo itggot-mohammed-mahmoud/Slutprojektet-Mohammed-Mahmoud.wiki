@@ -1,3 +1,5 @@
 ![](http://www.purdue.edu/hhs/psy/about/directory/faculty/images/Samuel_Doug.jpg)
 
-### _Samuel skapar informationen som finns på sidan_
+### Samuel skapar informationen som finns på sidan
+
+Samuel är en hårt arbetande person som alltid ger sitt yttersta för att få fram så bra resultat som möjligt. 
