@@ -5,8 +5,6 @@
 
 Är du en person som vill vara delaktig och tycka till om vissa specifika grejer inom sidan så har du nu möjligheten till att kunna registrera dig på denna sida som en medlem. Är du registrerad på denna sida så kommer du kunna lägga till texter, bilder och liknande som du kommer kunna redigera precis såsom du vill, detta kommer då postas som en kommentar vid just stället du vill få svar besvarade på eller kanske ändringar som du vill ska ske. Självklart kommer detta först kontrolleras av skaparen eller en editor innan detta postas.
 
-## **Målgruppsanalys, Personas, Scenarios:**
-
 
 ### _Målgruppsanalys:_
 Hemsidans målgrupp riktar sig till ungdomar, vuxna och pensionärer i alla åldrar. Den är till för dig som är intresserad för landet Libanon, den är till för dig som har obesvarade frågor och som vill lära sig mer om landet. Den välkomnar dig som vill lära sig om alla underbara delikatesser som landet har att erbjuda, alla underbara ställen man kan besöka och rent av för dig som har obesvarade frågor kring landet. Jag kommer nu kort berätta om vad för sorts problem sidan kan lösa.
