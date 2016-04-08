@@ -6,3 +6,6 @@ Samuel är en hårt arbetande person som alltid ger sitt yttersta för att få f
 Han jobbar just nu på hemsidan för att dela med sig av alla information han kan om det underbara landet Libanon.
 
 ![](http://www.planetfigure.com/attachments/a-jpg.177740/)
+
+### Tyrion (Svarar på alla kommentarer och kollar så att sidan fungerar som den skall)
+Tyrion är en mycket motiverad person som alltid vill få det an känner för. Han är riktigt nogran och vill alltid att allt skall vara perfekt. Han beskrivs av arbetskollegorna som en riktig perfektionist och som en ledare. Han är riktigt ödmjuk och sprider glädje vart han än går.
