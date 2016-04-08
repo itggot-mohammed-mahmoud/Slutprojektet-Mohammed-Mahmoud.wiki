@@ -6,3 +6,4 @@ Samuel är en hårt arbetande person som alltid ger sitt yttersta för att få f
 Han jobbar just nu på hemsidan för att dela med sig av alla information han kan om det underbara landet Libanon.
 
 
+http://orig04.deviantart.net/5835/f/2012/113/2/d/tyrion_lannister_by_kelikala-d4xdz8o.png
