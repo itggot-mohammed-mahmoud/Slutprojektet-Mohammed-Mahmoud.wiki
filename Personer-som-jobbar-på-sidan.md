@@ -1,1 +1,1 @@
-![](http://www.samuel.com/en/HistoricalTimeline/2006.jpg)
+![](http://www.purdue.edu/hhs/psy/about/directory/faculty/images/Samuel_Doug.jpg)
