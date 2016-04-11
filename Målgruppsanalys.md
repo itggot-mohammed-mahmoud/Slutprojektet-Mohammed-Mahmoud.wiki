@@ -3,7 +3,7 @@ Hemsidan kommer användas primärt av personer som är intresserade av landet Li
 
 Hemsidans primära målgrupp är vuxna som vill besöka landet och som vill lära sig mer om exempelvis maten eller sevärdheterna som landet har att erbjuda. Hemsidan tillåter de att ta del av all information som är bra att veta om ifall man nu vill besöka landet. Om de nu har frågor som de vill få besvarade så kan de nu få hjälp av människorna som arbetar med sidan.
 
-Unga barn har kanske inget större intresse av användningen av hemsidan men de kan behöva använda den lika mycket beroende på hur de har det skolmässigt. När de blir äldre studenter så kan det tillkomma läxor och liknande med frågor om landet Libanon och då kan hemsidan vara av stor användning för dem.
+Ungdomar har kanske inget större intresse av användningen av hemsidan men de kan behöva använda den lika mycket beroende på hur de har det skolmässigt. När de blir äldre studenter så kan det tillkomma läxor och liknande med frågor om landet Libanon och då kan hemsidan vara av stor användning för dem.
 
 Övriga personer utanför målgruppen som kan tänkas hålla koll på hemsidan är personer som vill veta mer landet Libanon, vilka ställen som man borde besöka och vilken mat man borde smaka på. De kan sedan använda informationen de har lärt in till exempelvis skapandet av quiz eller något liknande.
 
