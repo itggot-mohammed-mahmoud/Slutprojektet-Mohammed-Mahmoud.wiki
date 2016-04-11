@@ -1,7 +1,7 @@
 ![](http://www.purdue.edu/hhs/psy/about/directory/faculty/images/Samuel_Doug.jpg)
 
 ### Samuel (Skapar informations texterna och bekräftar kommentarer/åsikter om texterna)
-Samuel är en hårt arbetande person som alltid ger sitt yttersta för att få fram så bra resultat som möjligt. Arbetskollegorna beskriver honom som en riktigt glad person som är lätt att tala med om alla sorters problem, han sprider mycket energi då han alltid är driven av att få ut det bästa av varje uppgift han tar sig åt.
+Samuel är en hårt arbetande person som alltid ger sitt yttersta för att få fram så bra resultat som möjligt. Arbetskollegorna beskriver honom som en riktigt glad person som är lätt att tala med om alla sorters problem, han sprider mycket energi då han alltid är driven av att få ut det bästa av varje uppgift han tar sig an.
 
 Han jobbar just nu på hemsidan för att dela med sig av alla information han kan om det underbara landet Libanon.
 
