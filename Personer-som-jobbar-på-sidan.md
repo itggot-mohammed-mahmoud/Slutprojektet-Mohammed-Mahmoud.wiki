@@ -9,7 +9,7 @@ Han jobbar just nu på hemsidan för att dela med sig av alla information han ka
 ![](http://www.planetfigure.com/attachments/a-jpg.177740/)
 
 ### Tyrion (Svarar på alla kommentarer som medlemmarna har och kollar så att sidan fungerar som den skall)
-Tyrion är en mycket motiverad person som alltid vill få det an känner för. Han är riktigt noggrann och vill alltid att allt skall vara perfekt. Han beskrivs av arbetskollegorna som en riktig perfektionist och som en ledare. Han är riktigt ödmjuk och sprider glädje vart han än går.
+Tyrion är en mycket motiverad person som alltid vill få det han känner för. Han är riktigt noggrann och vill alltid att allt skall vara perfekt. Han beskrivs av arbetskollegorna som en riktig perfektionist och som en ledare. Han är riktigt ödmjuk och sprider glädje vart han än går.
 
 
 ![](http://resources.mynewsdesk.com/image/upload/t_next_gen_span3_fit_and_crop/flky7pah1ncj35kfnczz.jpg)
