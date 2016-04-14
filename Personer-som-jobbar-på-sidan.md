@@ -18,3 +18,5 @@ Tyrion är en mycket motiverad person som alltid vill få det han känner för. 
 Vilhelm är en relativt lugn person som gillar att rita och som gillar att allt ser snyggt ut. Han är en riktigt försiktig person som gillar att ta allt steg för steg och som vill att allt skall vara perfekt. Han beskrivs som den perfekta gentlemannen och personen som alltid ger råd om klädsel och liknande.
 
 ![](http://www.armsmcgregor.com/wp-content/uploads/2016/01/247-3-258x258.jpg)
+
+### Gordon (Personen som åker runt i Libanon för att testa maten och sevärdheterna för att sedan ge rekommendationer till medlemmarna och läsarna)
