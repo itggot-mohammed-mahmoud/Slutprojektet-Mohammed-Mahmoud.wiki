@@ -20,3 +20,5 @@ Vilhelm är en relativt lugn person som gillar att rita och som gillar att allt 
 ![](http://www.armsmcgregor.com/wp-content/uploads/2016/01/247-3-258x258.jpg)
 
 ### Gordon (Personen som åker runt i Libanon för att testa maten och sevärdheterna för att sedan ge rekommendationer till medlemmarna och läsarna)
+
+Gordon är den äventyrs fyllda personen i gänget, han älskar att pröva på saker runt om i världen och älskar all sorts mat. Han är en riktigt social person som alltid vill lära sig något nytt och som gillar att ta allt försiktigt. Han beskrivs av sina kollegor som Indiana Jones, personen som upptäcker saker och som alltid delar med sig av det han har lärt sig.
