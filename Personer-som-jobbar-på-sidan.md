@@ -1,3 +1,4 @@
+![](https://upload.wikimedia.org/wikipedia/commons/2/26/Samuel_Ljungblahd-1.jpg)
 ![](http://www.purdue.edu/hhs/psy/about/directory/faculty/images/Samuel_Doug.jpg)
 
 ### Samuel (Skapar informations texterna och bekräftar kommentarer/åsikter om texterna)
