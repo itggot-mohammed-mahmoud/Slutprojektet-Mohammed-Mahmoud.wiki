@@ -1,4 +1,4 @@
-![](http://www.rensheng2.com/upload/2016/02/23/e56dbb24-064b-4c40-9757-239ca6d8b3aa.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Samuel_Ljungblahd-1.jpg/240px-Samuel_Ljungblahd-1.jpg)
 ![](http://www.purdue.edu/hhs/psy/about/directory/faculty/images/Samuel_Doug.jpg)
 
 ### Samuel (Skapar informations texterna och bekräftar kommentarer/åsikter om texterna)
