@@ -5,9 +5,9 @@ Hemsidans primära målgrupp är vuxna som vill besöka landet och som vill lär
 
 Ungdomar har kanske inget större intresse av användningen av hemsidan men de kan behöva använda den lika mycket beroende på hur de har det skolmässigt. När de blir äldre studenter så kan det tillkomma läxor och liknande med frågor om landet Libanon och då kan hemsidan vara av stor användning för dem.
 
-(Beta version - Vem och varför?) Övriga personer utanför målgruppen som kan tänkas hålla koll på hemsidan är personer som vill veta mer landet Libanon, vilka ställen som man borde besöka och vilken mat man borde smaka på. De kan sedan använda informationen de har lärt in till exempelvis skapandet av quiz eller något liknande.
+Övriga personer utanför målgruppen som kan tänkas hålla koll på hemsidan är personer som vill veta mer landet Libanon, vilka ställen som man borde besöka och vilken mat man borde smaka på. De kan sedan använda informationen de har lärt in till exempelvis skapandet av quiz eller något liknande.
 
-Åldern i målgruppen sträcker sig från 10-28 och upp till 60 ifall föräldrar nu bestämmer sig för att använda hemsidan för att kanske besöka landet. (-//-)
+Åldern i målgruppen sträcker sig från 10-28 och upp till 60 ifall föräldrar nu bestämmer sig för att använda hemsidan för att kanske inom en snar framtid besöka landet.
 
 
 #### _Mat älskare:_
