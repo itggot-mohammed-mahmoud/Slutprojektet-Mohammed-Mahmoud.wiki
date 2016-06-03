@@ -1,7 +1,6 @@
 ###Startsida
 
-![](https://drive.google.com/open?id=0Bw5xl_V-iQatVjVXWlU5cWVXZmM)
-
+![](https://drive.google.com/a/itggot.se/file/d/0Bw5xl_V-iQatVjVXWlU5cWVXZmM/view?usp=sharing)
 ###Startsida som medlem
 
 ![](https://raw.githubusercontent.com/itggot-mohammed-mahmoud/Slutprojektet-Mohammed-Mahmoud/master/BILDER/2016-04-26%2013.10.03.jpg)
