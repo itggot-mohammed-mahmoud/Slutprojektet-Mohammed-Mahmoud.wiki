@@ -29,3 +29,7 @@
 ###Bli medlem sidan
 
 ![](https://github.com/itggot-mohammed-mahmoud/Slutprojektet-Mohammed-Mahmoud/blob/master/BILDER/20160603_093831.jpg)
+
+###Edit knappen
+
+Edit knappen syns enbart för admins på sidan. Därför har jag ritat till den på mockupsen. För icke admins så finns inte den knappen.
